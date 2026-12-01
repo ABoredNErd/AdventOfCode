@@ -25,7 +25,7 @@ public class DayOne {
             }
         }
         ArrayList<Long> values = new ArrayList<>(count.values());
-        Collections.sort(values, Collections.reverseOrder());
+        Collections.sort(values);
 
         Long result = 0l;
         List<Integer> added =  new ArrayList<>();
