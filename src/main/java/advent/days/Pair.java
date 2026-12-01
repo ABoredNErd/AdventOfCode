@@ -13,4 +13,11 @@ public class Pair<T1, T2> {
         this.first = right.first;
         this.second = right.second;
     }
+
+    public Pair(){
+    }
+
+    public String toString(){
+        return "First: " + first.toString() + " // Second: " + second.toString();
+    }
 }
